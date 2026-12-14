@@ -55,8 +55,9 @@ Mi conclusión es que sí hay hibridación y no solo multimedia, porque el anál
 
 El ajedrez es un juego más que un medio como el cine o la tipografía, así que lo que se hibrida es la lógica del juego con técnicas de software (simulación, visualización de datos, tutoría adaptativa). Y tampoco lo considero una nueva plataforma de medios, como el móvil, sino una aplicación que se apoya en ellas.
 
-![Interfaz de revisión y análisis en Chess.com](img/chess_hibridacion.png)
+![Interfaz de revisión y análisis en Chess.com](images/chess-app.png)
 
+![Interfaz de revisión y análisis en Chess.com](images/chess-app2.png)
 *Figura 1. Revisión de partida en Chess.com: tablero, barra de evaluación, flechas y evaluación de jugadas. Captura propia de Chess.com.*
 
 ---
@@ -91,7 +92,7 @@ Creo que es hibridación real y no una suma de funciones, porque la función ent
 
 Notion nace como herramienta de productividad y no como medio cultural, así que su hibridación se aprecia sobre todo en el plano de los documentos y los datos, más que en el estético.
 
-![Espacio de trabajo en Notion](img/notion_hibridacion.png)
+![Espacio de trabajo en Notion](images/notion.png)
 
 *Figura 2. Organización de tareas en Notion: página por bloques y base de datos con distintas vistas. Captura propia de Notion.*
 
