@@ -7,6 +7,26 @@
 
 ---
 
+## Índice
+
+- [1. Introducción: ¿qué es la hibridación de medios y cómo distinguirla?](#1-introducción-qué-es-la-hibridación-de-medios-y-cómo-distinguirla)
+- [2. Caso 1: Chess.com — el tablero convertido en un sistema de análisis y aprendizaje](#2-caso-1-chesscom--el-tablero-convertido-en-un-sistema-de-análisis-y-aprendizaje)
+  - [Cómo funciona y qué medios incorpora](#cómo-funciona-y-qué-medios-incorpora)
+  - [Análisis con las gafas de Manovich](#análisis-con-las-gafas-de-manovich)
+  - [Estrategia de hibridación y tercer nivel de Manovich](#estrategia-de-hibridación-y-tercer-nivel-de-manovich)
+  - [Mi opinión](#mi-opinión)
+- [3. Caso 2: Notion — documento, base de datos y plantillas compartidas en un mismo espacio](#3-caso-2-notion--documento-base-de-datos-y-plantillas-compartidas-en-un-mismo-espacio)
+  - [Cómo funciona y qué medios incorpora](#cómo-funciona-y-qué-medios-incorpora-1)
+  - [Análisis con las gafas de Manovich](#análisis-con-las-gafas-de-manovich-1)
+  - [Estrategia de hibridación y tercer nivel de Manovich](#estrategia-de-hibridación-y-tercer-nivel-de-manovich-1)
+  - [Mi opinión](#mi-opinión-1)
+- [4. Valoración personal y conclusiones](#4-valoración-personal-y-conclusiones)
+- [5. Bibliografía y referencias](#5-bibliografía-y-referencias)
+  - [Declaración de uso de IA](#declaración-de-uso-de-ia)
+- [6. Licencia](#6-licencia)
+
+---
+
 ## 1. Introducción: ¿qué es la hibridación de medios y cómo distinguirla?
 
 Para empezar, me apoyo en la idea central de Lev Manovich en *El software toma el mando* (2013): el ordenador es un «metamedio», es decir, una máquina que simula los medios que ya existían y, además, les añade cosas que antes no podían hacer. Desde ahí, creo que no todo lo que junta varios medios en una pantalla es hibridación. Para distinguirlo me quedo con tres conceptos:
@@ -25,7 +45,7 @@ Para decidir si un caso es una hibridación de verdad, me hago estas preguntas, 
 
 ---
 
-## 2. Caso 1: Chess.com — el tablero convertido en un sistema de análisis y aprendizaje
+## 2. Caso 1: Chess.com - el tablero convertido en un sistema de análisis y aprendizaje
 
 ### Cómo funciona y qué medios incorpora
 
@@ -63,7 +83,7 @@ El ajedrez es un juego más que un medio como el cine o la tipografía, así que
 
 ---
 
-## 3. Caso 2: Notion — documento, base de datos y plantillas compartidas en un mismo espacio
+## 3. Caso 2: Notion - documento, base de datos y plantillas compartidas en un mismo espacio
 
 ### Cómo funciona y qué medios incorpora
 
