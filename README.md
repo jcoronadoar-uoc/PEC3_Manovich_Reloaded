@@ -5,6 +5,9 @@
 * **Fecha:** 12/12/2026
 * **Licencia:** <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank">Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>.
 
+![Redescubriendo la hibridación de Chess.com y Notion](images/portada.jpg)
+*Portada elaborada mediante IA generativa (Anthropic. (2026). *Claude*) a partir de indicaciones del autor.*
+
 ---
 
 ## Índice
@@ -79,7 +82,7 @@ El ajedrez es un juego más que un medio como el cine o la tipografía, así que
 ![Interfaz de revisión y análisis en Chess.com](images/chess-app.png)
 
 ![Interfaz de revisión y análisis en Chess.com](images/chess-app2.png)
-*Figura 1. Revisión de partida en Chess.com: tablero, barra de evaluación, flechas y evaluación de jugadas. Captura propia de Chess.com.*
+*Figura 1 y 2. Revisión de partida en Chess.com: tablero, barra de evaluación, flechas y evaluación de jugadas. Captura propia de Chess.com.*
 
 ---
 
@@ -115,7 +118,7 @@ Notion nace como herramienta de productividad y no como medio cultural, así que
 
 ![Espacio de trabajo en Notion](images/notion.png)
 
-*Figura 2. Organización de tareas en Notion: página por bloques y base de datos con distintas vistas. Captura propia de Notion.*
+*Figura 3. Organización de tareas en Notion: página por bloques y base de datos con distintas vistas. Captura propia de Notion.*
 
 ---
 
@@ -129,6 +132,7 @@ Lo que más destaco de analizar los dos casos es cómo cambia mi forma de aprend
 
 ## 5. Bibliografía y referencias
 
+* Anthropic. (2026). *Claude* [Modelo extenso de lenguaje e IA generativa]. https://claude.ai/
 * Bolter, J. D., y Grusin, R. (1999). *Remediation: Understanding new media*. MIT Press.
 * Chess.com. (s. f.). *Conoce la suscripción Premium de Chess.com*. Consultado el 12 de diciembre de 2026, en <a href="https://www.chess.com/es/article/view/suscripcion-premium-ajedrez" target="_blank">https://www.chess.com/es/article/view/suscripcion-premium-ajedrez</a>
 * Lichess. (s. f.). *Lichess.org*. Consultado el 14 de diciembre de 2026, en https://lichess.org
@@ -139,7 +143,7 @@ Lo que más destaco de analizar los dos casos es cómo cambia mi forma de aprend
 
 ### Declaración de uso de IA
 
-En este trabajo he utilizado Claude (Anthropic) como apoyo para la estructura del análisis, la orientación en la búsqueda de fuentes, la revisión de borradores y sobre todo para montar el formato en Markdown. La selección de los casos, la experiencia de uso, la elaboración del texto de cada caso y el análisis y la validación final del documento son responsabilidad del autor.
+En este trabajo he utilizado Claude (Anthropic) como apoyo para la estructura del análisis, la orientación en la búsqueda de fuentes, la revisión de borradores, la generación de la imagen de portada y sobre todo para montar el formato en Markdown. La selección de los casos, la experiencia de uso, la elaboración del texto de cada caso y el análisis y la validación final del documento son responsabilidad del autor.
 
 ---
 
