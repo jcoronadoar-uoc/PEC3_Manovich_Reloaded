@@ -1,21 +1,21 @@
 # PEC3: Visionando el futuro con las gafas de Manovich: Redescubriendo la hibridación
 
-* **Autor:** Jose Miguel Coronado Aroca ('jcoronadoar@uoc.edu')
+* **Autor:** Jose Miguel Coronado Aroca (jcoronadoar@uoc.edu)
 * **Asignatura:** Cultura Digital - Grado Multimedia (UOC)
 * **Fecha:** 12/12/2026
-* **Licencia:** [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+* **Licencia:** <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank">Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>.
 
 ---
 
 ## Índice
 
 - [1. Introducción: ¿qué es la hibridación de medios y cómo distinguirla?](#1-introducción-qué-es-la-hibridación-de-medios-y-cómo-distinguirla)
-- [2. Caso 1: Chess.com — el tablero convertido en un sistema de análisis y aprendizaje](#2-caso-1-chesscom-el-tablero-convertido-en-un-sistema-de-análisis-y-aprendizaje)
+- [2. Caso 1: Chess.com - el tablero convertido en un sistema de análisis y aprendizaje](#2-caso-1-chesscom---el-tablero-convertido-en-un-sistema-de-análisis-y-aprendizaje)
   - [Cómo funciona y qué medios incorpora](#cómo-funciona-y-qué-medios-incorpora)
   - [Análisis con las gafas de Manovich](#análisis-con-las-gafas-de-manovich)
   - [Estrategia de hibridación y tercer nivel de Manovich](#estrategia-de-hibridación-y-tercer-nivel-de-manovich)
   - [Mi opinión](#mi-opinión)
-- [3. Caso 2: Notion — documento, base de datos y plantillas compartidas en un mismo espacio](#3-caso-2-notion-documento-base-de-datos-y-plantillas-compartidas-en-un-mismo-espacio)
+- [3. Caso 2: Notion - documento, base de datos y plantillas compartidas en un mismo espacio](#3-caso-2-notion---documento-base-de-datos-y-plantillas-compartidas-en-un-mismo-espacio)
   - [Cómo funciona y qué medios incorpora](#cómo-funciona-y-qué-medios-incorpora-1)
   - [Análisis con las gafas de Manovich](#análisis-con-las-gafas-de-manovich-1)
   - [Estrategia de hibridación y tercer nivel de Manovich](#estrategia-de-hibridación-y-tercer-nivel-de-manovich-1)
@@ -130,12 +130,12 @@ Aun así, conviene matizarlo. Las dos son plataformas cerradas: la participació
 ## 5. Bibliografía y referencias
 
 * Bolter, J. D., y Grusin, R. (1999). *Remediation: Understanding new media*. MIT Press.
-* Chess.com. (s. f.). *Conoce la suscripción Premium de Chess.com*. Consultado el 14 de diciembre de 2026, en https://www.chess.com/es/article/view/suscripcion-premium-ajedrez
+* Chess.com. (s. f.). *Conoce la suscripción Premium de Chess.com*. Consultado el 12 de diciembre de 2026, en <a href="https://www.chess.com/es/article/view/suscripcion-premium-ajedrez" target="_blank">https://www.chess.com/es/article/view/suscripcion-premium-ajedrez</a>
 * Lichess. (s. f.). *Lichess.org*. Consultado el 14 de diciembre de 2026, en https://lichess.org
 * Manovich, L. (2005). *El lenguaje de los nuevos medios de comunicación: la imagen en la era digital*. Paidós.
 * Manovich, L. (2007). *Understanding hybrid media*. https://manovich.net/index.php/projects/understanding-hybrid-media
 * Manovich, L. (2013). *Software takes command*. Bloomsbury Academic. https://library.oapen.org/bitstream/20.500.12657/58738/1/9781623566722.pdf
-* Notion Labs. (s. f.). *La guía definitiva sobre las plantillas de Notion*. Consultado el 14 de diciembre de 2026, en https://www.notion.com/es-es/help/guides/the-ultimate-guide-to-notion-templates
+* Notion Labs. (s. f.). *La guía definitiva sobre las plantillas de Notion*. Consultado el 12 de diciembre de 2026, en <a href="https://www.notion.com/es-es/help/guides/the-ultimate-guide-to-notion-templates" target="_blank">https://www.notion.com/es-es/help/guides/the-ultimate-guide-to-notion-templates</a>
 
 ### Declaración de uso de IA
 
@@ -149,4 +149,4 @@ En este trabajo he utilizado Claude (Anthropic) como apoyo para la estructura de
   <img src="images/ccbysa-40.png" alt="CC BY-SA 4.0" width="90">
 </a>
 
-Propuesta de licencia para el texto original y los esquemas de este ensayo: [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). La licencia cubre el texto de este documento. Las capturas de pantalla pertenecen a Chess.com y a Notion y se incluyen solo con fines ilustrativos y académicos.
+Propuesta de licencia para el texto original y los esquemas de este ensayo: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank">Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>. La licencia cubre el texto de este documento. Las capturas de pantalla pertenecen a Chess.com y a Notion y se incluyen solo con fines ilustrativos y académicos.
