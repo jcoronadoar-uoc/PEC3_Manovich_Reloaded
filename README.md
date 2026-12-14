@@ -138,7 +138,7 @@ Lo que más destaco de analizar los dos casos es cómo cambia mi forma de aprend
 * Lichess. (s. f.). *Lichess.org*. Consultado el 14 de diciembre de 2026, en https://lichess.org
 * Manovich, L. (2005). *El lenguaje de los nuevos medios de comunicación: la imagen en la era digital*. Paidós.
 * Manovich, L. (2007). *Understanding hybrid media*. https://manovich.net/index.php/projects/understanding-hybrid-media
-* Manovich, L. (2013). *Software takes command*. Bloomsbury Academic. https://library.oapen.org/bitstream/20.500.12657/58738/1/9781623566722.pdf
+* Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Barcelona: Editorial UOC.
 * Notion Labs. (s. f.). *La guía definitiva sobre las plantillas de Notion*. Consultado el 12 de diciembre de 2026, en <a href="https://www.notion.com/es-es/help/guides/the-ultimate-guide-to-notion-templates" target="_blank">https://www.notion.com/es-es/help/guides/the-ultimate-guide-to-notion-templates</a>
 
 ### Declaración de uso de IA
