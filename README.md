@@ -1,8 +1,9 @@
-# PEC3: Visionando el futuro con las gafas de Manovich — Redescubriendo la hibridación
+# PEC3: Visionando el futuro con las gafas de Manovich: Redescubriendo la hibridación
 
 * **Autor:** Jose Miguel Coronado Aroca ('jcoronadoar@uoc.edu')
 * **Asignatura:** Cultura Digital - Grado Multimedia (UOC)
-* **Licencia:** [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). La licencia cubre el texto de este documento. Las capturas de pantalla pertenecen a Chess.com y a Notion y se incluyen solo con fines ilustrativos y académicos.
+* **Fecha:** 12/12/2026
+* **Licencia:** [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
 ---
 
@@ -118,4 +119,12 @@ Aun así, conviene matizarlo. Las dos son plataformas cerradas: la participació
 
 ### Declaración de uso de IA
 
-En este trabajo he utilizado Gemini (Google) y Claude (Anthropic) como apoyo para la estructura del análisis, la orientación en la búsqueda de fuentes, la revisión de borradores y el formato en Markdown. La selección de los casos, la experiencia de uso, el análisis y la validación final del documento son responsabilidad del autor.
+En este trabajo he utilizado Claude (Anthropic) como apoyo para la estructura del análisis, la orientación en la búsqueda de fuentes, la revisión de borradores y sobre todo para montar el formato en Markdown. La selección de los casos, la experiencia de uso, la elaboración del texto de cada caso y el análisis y la validación final del documento son responsabilidad del autor.
+
+---
+
+## 6. Licencia
+
+![CC BY-SA 4.0](images/ccbysa-40.png)
+
+Propuesta de licencia para el texto original y los esquemas de este ensayo: [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). La licencia cubre el texto de este documento. Las capturas de pantalla pertenecen a Chess.com y a Notion y se incluyen solo con fines ilustrativos y académicos.
