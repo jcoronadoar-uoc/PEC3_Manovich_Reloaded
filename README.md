@@ -10,12 +10,12 @@
 ## Índice
 
 - [1. Introducción: ¿qué es la hibridación de medios y cómo distinguirla?](#1-introducción-qué-es-la-hibridación-de-medios-y-cómo-distinguirla)
-- [2. Caso 1: Chess.com — el tablero convertido en un sistema de análisis y aprendizaje](#2-caso-1-chesscom--el-tablero-convertido-en-un-sistema-de-análisis-y-aprendizaje)
+- [2. Caso 1: Chess.com — el tablero convertido en un sistema de análisis y aprendizaje](#2-caso-1-chesscom-el-tablero-convertido-en-un-sistema-de-análisis-y-aprendizaje)
   - [Cómo funciona y qué medios incorpora](#cómo-funciona-y-qué-medios-incorpora)
   - [Análisis con las gafas de Manovich](#análisis-con-las-gafas-de-manovich)
   - [Estrategia de hibridación y tercer nivel de Manovich](#estrategia-de-hibridación-y-tercer-nivel-de-manovich)
   - [Mi opinión](#mi-opinión)
-- [3. Caso 2: Notion — documento, base de datos y plantillas compartidas en un mismo espacio](#3-caso-2-notion--documento-base-de-datos-y-plantillas-compartidas-en-un-mismo-espacio)
+- [3. Caso 2: Notion — documento, base de datos y plantillas compartidas en un mismo espacio](#3-caso-2-notion-documento-base-de-datos-y-plantillas-compartidas-en-un-mismo-espacio)
   - [Cómo funciona y qué medios incorpora](#cómo-funciona-y-qué-medios-incorpora-1)
   - [Análisis con las gafas de Manovich](#análisis-con-las-gafas-de-manovich-1)
   - [Estrategia de hibridación y tercer nivel de Manovich](#estrategia-de-hibridación-y-tercer-nivel-de-manovich-1)
@@ -145,6 +145,8 @@ En este trabajo he utilizado Claude (Anthropic) como apoyo para la estructura de
 
 ## 6. Licencia
 
-![CC BY-SA 4.0](images/ccbysa-40.png)
+<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank">
+  <img src="images/ccbysa-40.png" alt="CC BY-SA 4.0" width="90">
+</a>
 
 Propuesta de licencia para el texto original y los esquemas de este ensayo: [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). La licencia cubre el texto de este documento. Las capturas de pantalla pertenecen a Chess.com y a Notion y se incluyen solo con fines ilustrativos y académicos.
