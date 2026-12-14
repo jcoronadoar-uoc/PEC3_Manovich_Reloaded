@@ -5,7 +5,7 @@
 * **Fecha:** 12/12/2026
 * **Licencia:** <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank">Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>.
 
-![Redescubriendo la hibridación de Chess.com y Notion](images/portada.jpg)
+![Redescubriendo la hibridación de Chess.com y Notion](images/portada.jpeg)
 *Portada elaborada mediante IA generativa (Anthropic. (2026). *Claude*) a partir de indicaciones del autor.*
 
 ---
