@@ -121,9 +121,9 @@ Notion nace como herramienta de productividad y no como medio cultural, así que
 
 ## 4. Valoración personal y conclusiones
 
-Con las gafas de Manovich, Chess.com y Notion me demuestran que la hibridación sigue viva y que hoy incorpora cosas como la nube, la participación masiva y la IA integrada. Como usuario habitual de las dos, noto que el software no se limita a imitar un tablero o una libreta: convierte lo que hago (una partida, una tarea) en datos que se pueden analizar, filtrar y reorganizar.
+Con las gafas de Manovich, Chess.com y Notion me muestran que la hibridación sigue viva y que hoy incorpora cosas como la nube, la participación masiva y la IA integrada. Como usuario habitual de las dos, noto que el software convierte lo que hago (una partida, una tarea) en datos que se pueden analizar, filtrar y reorganizar.
 
-Aun así, conviene matizarlo. Las dos son plataformas cerradas: la participación (partidas, plantillas) ocurre dentro de unas reglas que fija una empresa, a diferencia de alternativas abiertas como Lichess en el ajedrez (Lichess, s. f.) o del propio modelo de GitHub que inspira esta PEC. Por eso creo que la pregunta no es solo si hay hibridación, sino también quién controla el entorno en el que ocurre.
+Lo que más destaco de analizar los dos casos es cómo cambia mi forma de aprender y de organizarme. En Chess.com, el reto diario, la partida y la revisión de mis errores están en la misma interfaz, y el error se vuelve un dato visual que puedo consultar al momento. En Notion, una única base de datos de tareas me sirve como tablero, tabla o calendario según lo que necesite. Manovich (2013, pp. 6 y ss.) sostiene que el software ha tomado el mando de los medios y de la sociedad, y en mi experiencia ese mando llega también a cómo planifico y cómo practico: lo hago a través de datos, filtros y vistas que con un tablero físico o una libreta no tenía.
 
 ---
 
